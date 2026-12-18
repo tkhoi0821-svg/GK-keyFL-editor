@@ -1,0 +1,9 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Type=Application
+Name=GK KeyFL Editor (build and run)
+Comment=Tu cai thu vien, build va mo GK KeyFL Editor
+Exec=bash -c 'cd "$(dirname "$0")" && bash build-fedora.sh' %k
+Terminal=true
+Icon=applications-graphics
+Categories=Graphics;Development;

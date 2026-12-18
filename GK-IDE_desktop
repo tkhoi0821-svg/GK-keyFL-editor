@@ -1,0 +1,9 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Type=Application
+Name=GK IDE (browser)
+Comment=Sua code, build va chay GK KeyFL Editor trong trinh duyet
+Exec=bash -c 'cd "$(dirname "$0")" && python3 gk-ide.py' %k
+Terminal=true
+Icon=applications-development
+Categories=Development;
